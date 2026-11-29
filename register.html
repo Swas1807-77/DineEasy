@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DineEasy | Register</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff4c2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px 15px;
+    overflow-y:auto;
+	overflow-x:hidden; 
+}
+
+/* Background */
+
+.circle1{
+    position:absolute;
+    width:280px;
+    height:280px;
+    background:#ffd166;
+    border-radius:50%;
+    top:-80px;
+    left:-80px;
+    opacity:.35;
+}
+
+.circle2{
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#ea580c;
+    border-radius:50%;
+    bottom:-150px;
+    right:-120px;
+    opacity:.15;
+}
+
+/* Card */
+
+.container{
+    width:900px;
+    max-width:90%;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+/* Left Side */
+
+.left{
+    width:50%;
+    background:linear-gradient(135deg,#ea580c,#d97706);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:50px;
+}
+
+.left span{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.left h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.left p{
+    line-height:1.7;
+    font-size:17px;
+}
+
+/* Right Side */
+
+.right{
+    width:50%;
+    padding:45px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:20px;
+}
+
+.logo span{
+    color:#7c2d12;
+}
+
+.right h2{
+    color:#3b2a00;
+    margin-bottom:25px;
+}
+
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    color:#6b4f00;
+    font-weight:500;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border:2px solid #f3d28c;
+    border-radius:12px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+.input-box input:focus{
+    border-color:#ea580c;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:35px;
+    background:#ea580c;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:10px;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+.login-link{
+    text-align:center;
+    margin-top:22px;
+    color:#555;
+}
+
+.login-link a{
+    color:#ea580c;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:850px){
+
+.container{
+    flex-direction:column;
+}
+
+.left,
+.right{
+    width:100%;
+}
+
+.left{
+    padding:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle1"></div>
+<div class="circle2"></div>
+
+<div class="container">
+
+    <div class="left">
+
+        <span>🍽️</span>
+
+        <h1>Join DineEasy</h1>
+
+        <p>
+            Create your account and discover restaurants
+            recommended especially for your taste, mood and budget.
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <div class="logo">
+            Dine<span>Easy</span>
+        </div>
+
+        <h2>Create Your Account</h2>
+
+        <form action="registration_process.php" method="POST">
+
+            <div class="input-box">
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    name="name"
+					id="name"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    name="email"
+					id="email"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+					id="password"
+                    placeholder="Create a password"
+                    required>
+            </div>
+
+            <div class="input-box">
+                <label>Confirm Password</label>
+                <input
+                    type="password"
+                    name="confirm_password"
+					id="confirm_password"
+                    placeholder="Confirm your password"
+                    required>
+            </div>
+
+            <button type="submit">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="login-link">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login Here
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
