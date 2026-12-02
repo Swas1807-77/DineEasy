@@ -835,8 +835,7 @@ footer span{
 
         <div class="example">
 
-            "I want a romantic Italian restaurant
-            for two under ₹2000."
+            Cuisine: "Italian 🍝"
 
         </div>
 
@@ -844,8 +843,7 @@ footer span{
 
         <div class="example">
 
-            "Find a quiet café where I can
-            work for a few hours."
+            Ambience: "Elegant ✨"
 
         </div>
 
@@ -853,8 +851,7 @@ footer span{
 
         <div class="example">
 
-            "I need a family-friendly restaurant
-            with vegetarian options."
+            Price Range: "Rs.1500 💸"
 
         </div>
 
